@@ -1,0 +1,4 @@
+models/
+debug_segments/
+__pycache__/
+*.pyc

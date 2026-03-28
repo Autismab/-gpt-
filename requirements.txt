@@ -1,0 +1,8 @@
+sounddevice>=0.4.6
+vosk>=0.3.45
+webrtcvad-wheels>=2.0.14
+faster-whisper>=1.2.1
+httpx>=0.24.1
+edge-tts>=6.1.12
+pydub>=0.25.1
+numpy>=1.26.4
